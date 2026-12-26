@@ -6,10 +6,10 @@ The whole bench on your PC. Free, with no limits.
 
 The Windows app is free. In its Local mode there are no limits on boards, routes, readiness checks or order files, and your boards stay on your PC. You sign in once; the AI runs on your own model key or coding agent, billed by your provider.
 
-## New in 0.5.0
+## New in 0.5.1
 
-- Free, with no limits, in Local mode
-- The latest tscircuit engine: routing 7% faster
+- Large boards build in about half the time
+- Building again after an edit: about 3x faster
 
 ## What it does
 
